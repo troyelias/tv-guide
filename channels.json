@@ -1,0 +1,445 @@
+{
+ "mode": "nightly",
+ "ran_utc": "2026-12-05 22:32",
+ "missing_on": {
+  "main": 64,
+  "backup": 111
+ },
+ "newly_missing": {
+  "main": [],
+  "backup": []
+ },
+ "login": {
+  "main": "ok",
+  "backup": "ok"
+ },
+ "matched": {
+  "main": 380,
+  "backup": 333
+ },
+ "main_days_left": 10.7,
+ "backup_days_left": 156.0,
+ "checkup_utc": "2026-12-05 22:32",
+ "second_try": {
+  "at_ist": "05:45",
+  "tried": 54,
+  "recovered": 0
+ },
+ "services_not_tested": 0,
+ "best_copy": {
+  "compared": 42,
+  "switched_to_better_copy": {
+   "main": [
+    "Sony Max HD",
+    "Aastha"
+   ],
+   "backup": [
+    "9XM",
+    "Star Plus HD",
+    "Sony HD",
+    "Sony Max HD",
+    "Sony Max 2 SD (UK)",
+    "Star Movies HD",
+    "&TV HD",
+    "92 News (UK)"
+   ]
+  },
+  "details": {
+   "9XM": "old copy didn't play -> 720p",
+   "Sony Max HD": "720p -> 1080p",
+   "Star Plus HD": "1080p, catch-up",
+   "Aastha": "576p -> 720p",
+   "Sony HD": "720p -> 1080p",
+   "Sony Max 2 SD (UK)": "576p, catch-up",
+   "Star Movies HD": "1080p, catch-up",
+   "&TV HD": "1080p, catch-up",
+   "92 News (UK)": "720p, catch-up"
+  }
+ },
+ "tested": {
+  "main": 380,
+  "backup": 333
+ },
+ "working": {
+  "main": 361,
+  "backup": 298
+ },
+ "drops": {},
+ "week": {
+  "from": "2026-11-30",
+  "to": "2026-12-06",
+  "mornings": 7,
+  "late_starts": [],
+  "reliability": {
+   "main": {
+    "avg_pct": 95.8,
+    "worst_pct": 95.0,
+    "mornings": 7
+   },
+   "backup": {
+    "avg_pct": 90.2,
+    "worst_pct": 89.5,
+    "mornings": 7
+   }
+  },
+  "flaky": [
+   "Prag News (failed 6 of 7 mornings)",
+   "Saama News (failed 6 of 7 mornings)",
+   "Roze News (failed 3 of 7 mornings)",
+   "Play TV (failed 2 of 7 mornings)"
+  ],
+  "newly_down": [
+   "India News Haryana",
+   "India News MP CG",
+   "India News Rajasthan",
+   "Prag News"
+  ],
+  "back_again": [],
+  "down_all_week": [
+   "BTV Kannada",
+   "Bhojpuri Cinema",
+   "Dabangg",
+   "Dhamaal HD",
+   "Dish Cine Active",
+   "Filmworld",
+   "Housefull Movies",
+   "Hungama Dil Se HD",
+   "Hungama Nazrana HD",
+   "K News India",
+   "Krishna Vani HD",
+   "Mastii",
+   "Mta Muslim (UK)",
+   "News9 Live",
+   "Prajaa TV",
+   "Romedy Now HD",
+   "SuperSport Cricket HD"
+  ],
+  "switched_now": [
+   "Abbtakk News",
+   "Dawn News",
+   "Hindi Khabar",
+   "Hungama Kadak Hits",
+   "Hungama Pop Pataka",
+   "Kanshi TV SD (UK)",
+   "SVBC",
+   "Sony Ten 3 Hindi HD",
+   "Sony Ten 5 HD",
+   "Sports18 1",
+   "Star Sports 1 HD",
+   "Star Sports 1 Tamil"
+  ]
+ },
+ "weekly_due": false,
+ "trend": [
+  {
+   "date": "2026-11-07",
+   "main_pct": null,
+   "backup_pct": 90.08746355685132,
+   "down": 21
+  },
+  {
+   "date": "2026-11-08",
+   "main_pct": 95.52631578947368,
+   "backup_pct": 90.990990990991,
+   "down": 19
+  },
+  {
+   "date": "2026-11-09",
+   "main_pct": 96.05263157894737,
+   "backup_pct": 90.990990990991,
+   "down": 19
+  },
+  {
+   "date": "2026-11-10",
+   "main_pct": 95.52631578947368,
+   "backup_pct": 90.69069069069069,
+   "down": 19
+  },
+  {
+   "date": "2026-11-11",
+   "main_pct": 95.52631578947368,
+   "backup_pct": 90.3903903903904,
+   "down": 19
+  },
+  {
+   "date": "2026-11-12",
+   "main_pct": 96.3157894736842,
+   "backup_pct": 91.5915915915916,
+   "down": 20
+  },
+  {
+   "date": "2026-11-13",
+   "main_pct": 95.78947368421052,
+   "backup_pct": 90.990990990991,
+   "down": 20
+  },
+  {
+   "date": "2026-11-14",
+   "main_pct": 90.52631578947368,
+   "backup_pct": 90.69069069069069,
+   "down": 33
+  },
+  {
+   "date": "2026-11-15",
+   "main_pct": 95.26315789473684,
+   "backup_pct": 90.69069069069069,
+   "down": 23
+  },
+  {
+   "date": "2026-11-16",
+   "main_pct": 96.05263157894737,
+   "backup_pct": 90.3903903903904,
+   "down": 21
+  },
+  {
+   "date": "2026-11-17",
+   "main_pct": 97.10526315789474,
+   "backup_pct": 91.29129129129129,
+   "down": 17
+  },
+  {
+   "date": "2026-11-18",
+   "main_pct": 96.57894736842105,
+   "backup_pct": 90.69069069069069,
+   "down": 19
+  },
+  {
+   "date": "2026-11-19",
+   "main_pct": 96.05263157894737,
+   "backup_pct": 90.3903903903904,
+   "down": 20
+  },
+  {
+   "date": "2026-11-20",
+   "main_pct": 96.3157894736842,
+   "backup_pct": 90.09009009009009,
+   "down": 19
+  },
+  {
+   "date": "2026-11-21",
+   "main_pct": 96.05263157894737,
+   "backup_pct": 90.990990990991,
+   "down": 19
+  },
+  {
+   "date": "2026-11-22",
+   "main_pct": 95.78947368421052,
+   "backup_pct": 89.7897897897898,
+   "down": 21
+  },
+  {
+   "date": "2026-11-23",
+   "main_pct": 96.3157894736842,
+   "backup_pct": 89.7897897897898,
+   "down": 21
+  },
+  {
+   "date": "2026-11-24",
+   "main_pct": 96.84210526315789,
+   "backup_pct": null,
+   "down": 12
+  },
+  {
+   "date": "2026-11-25",
+   "main_pct": 96.3157894736842,
+   "backup_pct": null,
+   "down": 14
+  },
+  {
+   "date": "2026-11-26",
+   "main_pct": 96.3157894736842,
+   "backup_pct": null,
+   "down": 14
+  },
+  {
+   "date": "2026-11-27",
+   "main_pct": 95.52631578947368,
+   "backup_pct": null,
+   "down": 17
+  },
+  {
+   "date": "2026-11-28",
+   "main_pct": 96.3157894736842,
+   "backup_pct": 90.3903903903904,
+   "down": 19
+  },
+  {
+   "date": "2026-11-29",
+   "main_pct": 96.05263157894737,
+   "backup_pct": 90.09009009009009,
+   "down": 19
+  },
+  {
+   "date": "2026-11-30",
+   "main_pct": 96.84210526315789,
+   "backup_pct": 90.09009009009009,
+   "down": 18
+  },
+  {
+   "date": "2026-12-01",
+   "main_pct": 96.05263157894737,
+   "backup_pct": 89.48948948948949,
+   "down": 21
+  },
+  {
+   "date": "2026-12-02",
+   "main_pct": 95.26315789473684,
+   "backup_pct": 90.3903903903904,
+   "down": 22
+  },
+  {
+   "date": "2026-12-03",
+   "main_pct": 95.52631578947368,
+   "backup_pct": 91.29129129129129,
+   "down": 21
+  },
+  {
+   "date": "2026-12-04",
+   "main_pct": 96.05263157894737,
+   "backup_pct": 90.09009009009009,
+   "down": 20
+  },
+  {
+   "date": "2026-12-05",
+   "main_pct": 96.05263157894737,
+   "backup_pct": 90.69069069069069,
+   "down": 19
+  },
+  {
+   "date": "2026-12-06",
+   "main_pct": 95.0,
+   "backup_pct": 89.48948948948949,
+   "down": 22
+  }
+ ],
+ "channels": 428,
+ "from_main": 367,
+ "from_backup": 61,
+ "spare_folder": 25,
+ "favourites_folder": 28,
+ "on_backup": [
+  "Abbtakk News",
+  "Dawn News",
+  "Hindi Khabar",
+  "Hungama Kadak Hits",
+  "Hungama Pop Pataka",
+  "Kanshi TV SD (UK)",
+  "SVBC",
+  "Sony Ten 3 Hindi HD",
+  "Sony Ten 5 HD",
+  "Sports18 1",
+  "Star Sports 1 HD",
+  "Star Sports 1 Tamil"
+ ],
+ "down_on_both": [
+  "BTV Kannada",
+  "Bhojpuri Cinema",
+  "Dabangg",
+  "Dhamaal HD",
+  "Dish Cine Active",
+  "Filmworld",
+  "Housefull Movies",
+  "Hungama Dil Se HD",
+  "Hungama Nazrana HD",
+  "India News Haryana",
+  "India News MP CG",
+  "India News Rajasthan",
+  "K News India",
+  "Krishna Vani HD",
+  "Mastii",
+  "Mta Muslim (UK)",
+  "News9 Live",
+  "Prag News",
+  "Prajaa TV",
+  "Romedy Now HD",
+  "Saama News",
+  "SuperSport Cricket HD"
+ ],
+ "not_on_either": [
+  "ATV Entertainment",
+  "Colors Cineplex Bollywood",
+  "Colors Cineplex Superhits",
+  "ET Now Swadesh",
+  "Filmazia Entertainment",
+  "Food XP",
+  "Gtv HD",
+  "Kohinoor News",
+  "Ltn Family",
+  "News One",
+  "News18 Assam North East",
+  "News18 Delhi NCR Jammu Kashmir",
+  "News18 Punjab Haryana",
+  "Rohi TV",
+  "Sindh Entertainment",
+  "Zee Biskope"
+ ],
+ "outage": false,
+ "not_working_folder": [
+  "Dabangg",
+  "Housefull Movies",
+  "Dish Cine Active",
+  "Hungama Nazrana HD",
+  "Hungama Dil Se HD",
+  "Mastii",
+  "K News India",
+  "News9 Live",
+  "Romedy Now HD",
+  "SuperSport Cricket HD",
+  "Krishna Vani HD",
+  "BTV Kannada",
+  "Prajaa TV",
+  "Bhojpuri Cinema",
+  "Dhamaal HD",
+  "Mta Muslim (UK)",
+  "Filmworld"
+ ],
+ "replacements": {},
+ "down_days": {
+  "India News Haryana": 1,
+  "India News Rajasthan": 1,
+  "India News MP CG": 1,
+  "Prag News": 6,
+  "Mta Muslim (UK)": 33,
+  "Saama News": 3,
+  "Filmworld": 9,
+  "Housefull Movies": 9,
+  "Dabangg": 33,
+  "Dish Cine Active": 9,
+  "Hungama Nazrana HD": 33,
+  "Hungama Dil Se HD": 33,
+  "Mastii": 33,
+  "Romedy Now HD": 9,
+  "K News India": 9,
+  "News9 Live": 9,
+  "BTV Kannada": 9,
+  "Prajaa TV": 9,
+  "SuperSport Cricket HD": 9,
+  "Bhojpuri Cinema": 11,
+  "Dhamaal HD": 33,
+  "Krishna Vani HD": 33
+ },
+ "down_guide_ids": [
+  "BTVKannada",
+  "Dabangg",
+  "DhamaalHD",
+  "DishCineActive",
+  "HousefullMovies",
+  "HungamaDilSeHD",
+  "HungamaNazranaHD",
+  "KNewsIndia",
+  "KrishnaVaniHD",
+  "MTAMuslim.uk",
+  "Mastiii.in",
+  "News9Live",
+  "PrajaaTV",
+  "ts13",
+  "ts14",
+  "ts174",
+  "ts181",
+  "ts222",
+  "ts423"
+ ],
+ "playlist_changed": true,
+ "hold": false,
+ "uploaded": true
+}
