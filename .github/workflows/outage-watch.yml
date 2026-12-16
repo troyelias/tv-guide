@@ -1,6 +1,6 @@
 name: Outage watch
 
-# Every hour: checks that the main service still logs in (no channel is played).
+# Every hour: checks that the main service still logs in (no channel is played), and that the backup service does too.
 # If it fails on two checks at least 40 minutes apart, every channel is switched to the backup service.
 # An outside task may also start this check each hour (at :17), so it keeps working when GitHub's timer is late.
 on:
@@ -67,7 +67,24 @@ jobs:
           fi
           gh issue list --state open --author "app/github-actions" --search "Main service down - using backup in:title" --json number -q '.[].number' | grep -q . || \
             gh issue create --title "Main service down - using backup" --assignee "$GITHUB_REPOSITORY_OWNER" \
-              --body "The main service stopped logging in twice in a row, so every channel was switched to the backup service. It switches back automatically during the 4-7 AM (India) check-up once the main service works again."
+              --body "The main service stopped logging in twice in a row, so every channel was switched to the backup service. It switches back automatically during the 4-7 AM (India) check-up once the main service works again. If this lasts more than a day, check the main service's messages for a new server address or a renewal notice, update the PRO secret with the new link, and tell Claude."
+
+      - name: Check the backup service's login
+        run: |
+          # outside check-up hours only; the check-up tests the backup itself
+          hm=$(date -u +%H%M)
+          if [ "$hm" -ge 2200 ] || [ "$hm" -lt 145 ]; then exit 0; fi
+          action=$(python3 scripts/backup_watch.py "$RUNNER_TEMP/watch.json")
+          echo "Backup service: $action"
+          title="Backup service not answering"
+          open=$(gh issue list --state open --author "app/github-actions" --search "\"$title\" in:title" --json number -q '.[0].number')
+          if [ "$action" = "alert" ] && [ -z "$open" ]; then
+            gh issue create --title "$title" --assignee "$GITHUB_REPOSITORY_OWNER" --body "The backup service stopped accepting its login on two checks at least 40 minutes apart. Nothing has changed on the TV: channels on the main service play as normal, and the morning check-up keeps the current channel list if the backup is still missing.
+
+          What to do: check the backup service's messages, email or Telegram for a **new server address** (or a renewal notice). If there is a new address, update the **PRO_2** secret in GitHub (repo → Settings → Secrets and variables → Actions → PRO_2 → pencil) with the full new link, then tell Claude. If there's no news, it is probably a short outage at the service: this alert closes by itself once it answers again."
+          elif [ "$action" = "clear" ] && [ -n "$open" ]; then
+            gh issue close "$open" --comment "The backup service is answering again - closing."
+          fi
 
       - name: Check that the morning check-up is still running
         run: |

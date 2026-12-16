@@ -505,6 +505,29 @@ def outage_and_alerts_test():
         r1 = subprocess.run([sys.executable, os.path.join(SCRIPTS, "outage_watch.py"), w], env=dict(env, CONFIRM_MIN="0.01"),
                             capture_output=True, text=True, timeout=120).stdout.strip()
         check(r1 == "switch", "one run confirms an outage by itself (fails, waits, fails again)")
+        # backup service login watch (alert only; never changes the TV)
+        bw = os.path.join(work, "b.json")
+        benv = dict(os.environ, PRO_2="http://127.0.0.1:9/get.php?username=u&password=p")
+        brun = lambda e=benv: subprocess.run([sys.executable, os.path.join(SCRIPTS, "backup_watch.py"), bw], env=e,  # noqa: E731
+                                             capture_output=True, text=True, timeout=120).stdout.strip()
+        check(brun() == "none" and brun() == "none", "backup watch: two failures minutes apart raise nothing")
+        d = json.load(open(bw)); d["b_last_fail"] -= 45 * 60; json.dump(d, open(bw, "w"))  # noqa: E702
+        check(brun() == "alert", "backup watch: failures 40+ minutes apart raise the alert")
+        d = json.load(open(bw)); d["b_last_fail"] -= 45 * 60; json.dump(d, open(bw, "w"))  # noqa: E702
+        check(brun() == "none", "backup watch: ...only once")
+        import http.server, threading
+        class OK(http.server.BaseHTTPRequestHandler):
+            def do_GET(self):
+                body = json.dumps({"user_info": {"auth": 1, "status": "Active"}}).encode()
+                self.send_response(200); self.send_header("Content-Type", "application/json"); self.end_headers()  # noqa: E702
+                self.wfile.write(body)
+            def log_message(self, *a):
+                pass
+        srv = http.server.HTTPServer(("127.0.0.1", 0), OK)
+        threading.Thread(target=srv.serve_forever, daemon=True).start()
+        okenv = dict(os.environ, PRO_2=f"http://127.0.0.1:{srv.server_port}/get.php?username=u&password=p")
+        check(brun(okenv) == "clear" and brun(okenv) == "none", "backup watch: answering again clears the alert")
+        srv.shutdown()
         json.dump({}, open(os.path.join(work, "s.json"), "w"))
         fav = next(c["name"] for c in json.load(open(os.path.join(ROOT, "catalog.json"), encoding="utf-8")) if c.get("must"))
         json.dump({"down_on_both": [fav], "down_days": {fav: 4},

@@ -31,8 +31,9 @@ A personal TV setup that looks after itself: one programme guide, one channel li
   the daily timing check finds it running ahead (3 s or more) and it plays; otherwise the normal rules apply. Only channels whose
   backup picture was measured as good as the main one (same size and frame rate, similar data rate) are marked.
 - **Midday guide refresh** (`midday-guide.yml`, about 1 PM India time): listings only; no contact with either service.
-- **Outage watch** (`outage-watch.yml`, hourly): checks the main service still logs in (no channel is played).
-  Two failures in a row switch every channel to the backup service at once.
+- **Outage watch** (`outage-watch.yml`, hourly): checks both services still log in (no channel is played).
+  Main service failing twice, 40+ minutes apart, switches every channel to the backup service at once; the backup failing
+  twice raises a "Backup service not answering" alert (usually a new server address: update `PRO_2`). Closes itself when it answers.
 - **Daytime spot check** (`spot-check.yml`, every 3 hours): tests the favourites only while nobody is watching; records results
   (status page, weekly report) and warns if a favourite stops playing during the day. Changes nothing on the TV.
 - **Grabber update test** (`grabber-update.yml`, weekly): the listings grabber is pinned to a known-good version
