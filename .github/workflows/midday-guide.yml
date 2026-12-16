@@ -17,12 +17,32 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # GitHub sometimes starts a scheduled run many hours late; one landing near the early-morning check-up
+  # only collides with it, so a scheduled run starting outside 11 AM - 9 PM India time stands down.
+  window:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.w.outputs.go }}
+    steps:
+      - id: w
+        run: |
+          h=$(TZ=Asia/Kolkata date +%-H)
+          if [ "${{ github.event_name }}" = "schedule" ] && { [ "$h" -lt 11 ] || [ "$h" -ge 21 ]; }; then
+            echo "Started at ${h}:xx India time - too late for the midday refresh; the morning check-up rebuilds the guide."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
   grab:
+    needs: window
+    if: ${{ needs.window.outputs.go == 'true' }}
     uses: ./.github/workflows/grab-listings.yml
 
   guide:
-    needs: grab
-    if: ${{ !cancelled() }}
+    needs: [window, grab]
+    if: ${{ !cancelled() && needs.window.outputs.go == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     environment:
