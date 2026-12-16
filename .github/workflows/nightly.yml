@@ -109,6 +109,17 @@ jobs:
           name: channels
           path: ${{ runner.temp }}/ch/
 
+      # outside "missed check-up" alarm (healthchecks.io): it alerts by itself if no check-in arrives on time,
+      # so it works even if GitHub and Claude are both down. Does nothing until the HC_PING_URL secret exists.
+      - name: Check in with the outside alarm
+        if: ${{ always() && env.MODE == 'nightly' && steps.run.outputs.skip != '1' }}
+        env:
+          HC_PING_URL: ${{ secrets.HC_PING_URL }}
+        run: |
+          [ -n "$HC_PING_URL" ] || { echo "No outside alarm set up"; exit 0; }
+          if [ "${{ job.status }}" = "success" ]; then u="$HC_PING_URL"; else u="$HC_PING_URL/fail"; fi
+          curl -fsS -m 15 --retry 3 -o /dev/null "$u" && echo "Checked in (${{ job.status }})" || echo "::warning::Outside alarm check-in failed"
+
   grab:
     needs: channels
     if: ${{ !cancelled() && needs.channels.outputs.skip != '1' }}
