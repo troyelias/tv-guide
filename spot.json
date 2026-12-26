@@ -1,0 +1,2383 @@
+{
+ "runs": [
+  {
+   "utc": "2026-12-18 20:38",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": false
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-19 06:30",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": false
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-19 13:24",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": false
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-19 19:53",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": false
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-20 06:37",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": false
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-20 13:33",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": false
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-20 20:11",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": false
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": false
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-21 07:23",
+   "ok": {
+    "Star Plus HD": {
+     "backup": true
+    },
+    "Zee TV HD": {
+     "backup": true
+    },
+    "Sony HD": {
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "backup": true
+    },
+    "Colors HD": {
+     "backup": true
+    },
+    "&TV HD": {
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "backup": true
+    },
+    "Star Gold HD": {
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "backup": true
+    },
+    "Sony Max HD": {
+     "backup": true
+    },
+    "&Pictures HD": {
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "backup": true
+    },
+    "9XM": {
+     "backup": true
+    },
+    "Zing": {
+     "backup": true
+    },
+    "B4U Music": {
+     "backup": true
+    },
+    "Zoom": {
+     "backup": true
+    },
+    "9X Jalwa": {
+     "backup": true
+    },
+    "MTV Plus HD": {
+     "backup": true
+    },
+    "Star Movies HD": {
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "backup": true
+    },
+    "MN+ HD": {
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "backup": false
+    },
+    "&Xplor HD": {
+     "backup": true
+    },
+    "Movies Now HD": {
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-21 19:51",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": false
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": false
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-22 07:38",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": false
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-22 17:36",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": false
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-23 07:23",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": true
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-23 15:01",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": true
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-23 21:24",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": false
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": true
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-24 07:31",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": false
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": false,
+     "backup": true
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-24 17:21",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": false
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-25 07:45",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": false,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-25 17:16",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-26 07:24",
+   "ok": {
+    "Star Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors HD": {
+     "main": true,
+     "backup": true
+    },
+    "&TV HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold HD": {
+     "main": true,
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Max HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Pictures HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Gold Thrills": {
+     "main": true
+    },
+    "9XM": {
+     "main": true,
+     "backup": true
+    },
+    "Zing": {
+     "main": true,
+     "backup": true
+    },
+    "B4U Music": {
+     "main": true,
+     "backup": true
+    },
+    "Zoom": {
+     "main": true,
+     "backup": true
+    },
+    "9X Jalwa": {
+     "main": true,
+     "backup": true
+    },
+    "MTV Beats HD": {
+     "main": true
+    },
+    "MTV Plus HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies HD": {
+     "main": true,
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "main": true,
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "main": true,
+     "backup": true
+    },
+    "MN+ HD": {
+     "main": true,
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "main": true,
+     "backup": true
+    },
+    "&Xplor HD": {
+     "main": true,
+     "backup": true
+    },
+    "Movies Now HD": {
+     "main": true,
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  },
+  {
+   "utc": "2026-12-26 16:29",
+   "ok": {
+    "Star Plus HD": {
+     "backup": true
+    },
+    "Zee TV HD": {
+     "backup": true
+    },
+    "Sony HD": {
+     "backup": true
+    },
+    "Star Bharat HD": {
+     "backup": true
+    },
+    "Colors HD": {
+     "backup": true
+    },
+    "&TV HD": {
+     "backup": true
+    },
+    "Sony SAB HD": {
+     "backup": true
+    },
+    "Star Gold HD": {
+     "backup": true
+    },
+    "Zee Cinema HD": {
+     "backup": true
+    },
+    "Sony Max HD": {
+     "backup": true
+    },
+    "&Pictures HD": {
+     "backup": true
+    },
+    "Star Gold Select HD": {
+     "backup": true
+    },
+    "9XM": {
+     "backup": true
+    },
+    "Zing": {
+     "backup": true
+    },
+    "B4U Music": {
+     "backup": true
+    },
+    "Zoom": {
+     "backup": true
+    },
+    "9X Jalwa": {
+     "backup": true
+    },
+    "MTV Plus HD": {
+     "backup": true
+    },
+    "Star Movies HD": {
+     "backup": true
+    },
+    "Star Movies Select HD": {
+     "backup": true
+    },
+    "Sony Pix HD": {
+     "backup": true
+    },
+    "MN+ HD": {
+     "backup": true
+    },
+    "Colors Infinity HD": {
+     "backup": true
+    },
+    "&Xplor HD": {
+     "backup": true
+    },
+    "Movies Now HD": {
+     "backup": true
+    },
+    "HBO 2": {
+     "backup": true
+    }
+   }
+  }
+ ],
+ "down_streak": {},
+ "summary": {
+  "checks_7d": 17,
+  "favourite_plays_pct_7d": 97.0,
+  "down_now": [],
+  "last_run_utc": "2026-12-26 16:29",
+  "lead": {
+   "Star Sports 1 HD": {
+    "ahead": "backup",
+    "secs": 9.2,
+    "utc": "2026-12-22 07:38"
+   },
+   "Star Sports 1 Hindi HD": {
+    "ahead": "main",
+    "secs": 29.6,
+    "utc": "2026-12-23 07:23"
+   },
+   "Star Sports 2 HD": {
+    "ahead": "backup",
+    "secs": 4.4,
+    "utc": "2026-12-23 07:23"
+   },
+   "Star Sports 3": {
+    "ahead": "backup",
+    "secs": 10.2,
+    "utc": "2026-12-24 07:31"
+   },
+   "Star Sports Select 2 HD": {
+    "ahead": "backup",
+    "secs": 7.6,
+    "utc": "2026-12-14 08:38"
+   },
+   "Eurosport HD": {
+    "ahead": "main",
+    "secs": 17.6,
+    "utc": "2026-12-22 07:38"
+   },
+   "DD Sports": {
+    "ahead": "backup",
+    "secs": 5.2,
+    "utc": "2026-12-25 07:45"
+   },
+   "Star Sports Select 1 HD": {
+    "ahead": "backup",
+    "secs": 19.6,
+    "utc": "2026-12-26 07:24"
+   },
+   "Sports18 1": {
+    "ahead": "main",
+    "secs": 0.4,
+    "utc": "2026-12-26 07:24"
+   },
+   "Sony Ten 5 HD": {
+    "ahead": "main",
+    "secs": 0.4,
+    "utc": "2026-12-26 07:24"
+   },
+   "Star Sports 1 Tamil": {
+    "ahead": "backup",
+    "secs": 4.4,
+    "utc": "2026-12-22 07:38"
+   },
+   "Sony Ten 1 HD": {
+    "ahead": "main",
+    "secs": 0.4,
+    "utc": "2026-12-22 07:38"
+   },
+   "Sony Ten 3 Hindi HD": {
+    "ahead": "backup",
+    "secs": 14.0,
+    "utc": "2026-12-23 07:23"
+   },
+   "Willow Cricket HD": {
+    "ahead": "backup",
+    "secs": 5.8,
+    "utc": "2026-12-25 07:45"
+   },
+   "Sony Ten 2 HD": {
+    "ahead": "main",
+    "secs": 0.4,
+    "utc": "2026-12-25 07:45"
+   }
+  }
+ },
+ "lead": {
+  "Star Sports 1 HD": {
+   "ahead": "backup",
+   "secs": 9.2,
+   "utc": "2026-12-22 07:38"
+  },
+  "Star Sports 1 Hindi HD": {
+   "ahead": "main",
+   "secs": 29.6,
+   "utc": "2026-12-23 07:23"
+  },
+  "Star Sports 2 HD": {
+   "ahead": "backup",
+   "secs": 4.4,
+   "utc": "2026-12-23 07:23"
+  },
+  "Star Sports 3": {
+   "ahead": "backup",
+   "secs": 10.2,
+   "utc": "2026-12-24 07:31"
+  },
+  "Star Sports Select 2 HD": {
+   "ahead": "backup",
+   "secs": 7.6,
+   "utc": "2026-12-14 08:38"
+  },
+  "Eurosport HD": {
+   "ahead": "main",
+   "secs": 17.6,
+   "utc": "2026-12-22 07:38"
+  },
+  "DD Sports": {
+   "ahead": "backup",
+   "secs": 5.2,
+   "utc": "2026-12-25 07:45"
+  },
+  "Star Sports Select 1 HD": {
+   "ahead": "backup",
+   "secs": 19.6,
+   "utc": "2026-12-26 07:24"
+  },
+  "Sports18 1": {
+   "ahead": "main",
+   "secs": 0.4,
+   "utc": "2026-12-26 07:24"
+  },
+  "Sony Ten 5 HD": {
+   "ahead": "main",
+   "secs": 0.4,
+   "utc": "2026-12-26 07:24"
+  },
+  "Star Sports 1 Tamil": {
+   "ahead": "backup",
+   "secs": 4.4,
+   "utc": "2026-12-22 07:38"
+  },
+  "Sony Ten 1 HD": {
+   "ahead": "main",
+   "secs": 0.4,
+   "utc": "2026-12-22 07:38"
+  },
+  "Sony Ten 3 Hindi HD": {
+   "ahead": "backup",
+   "secs": 14.0,
+   "utc": "2026-12-23 07:23"
+  },
+  "Willow Cricket HD": {
+   "ahead": "backup",
+   "secs": 5.8,
+   "utc": "2026-12-25 07:45"
+  },
+  "Sony Ten 2 HD": {
+   "ahead": "main",
+   "secs": 0.4,
+   "utc": "2026-12-25 07:45"
+  }
+ }
+}
