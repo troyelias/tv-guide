@@ -89,8 +89,10 @@ jobs:
       - name: Check that the morning check-up is still running
         run: |
           # judged by the last real check-up (the guide is refreshed at midday too, so its age alone can hide a miss)
-          last=$(curl -fsSL "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/guide/channels.json" | python3 -c "import json,sys; print(json.load(sys.stdin).get('checkup_utc',''))" 2>/dev/null)
-          [ -n "$last" ] || exit 0
+          # a brief GitHub hiccup (e.g. a 503) just skips this check until the next run; it must never fail the watch
+          last=$(curl -fsSL --retry 3 --retry-delay 10 "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/guide/channels.json" 2>/dev/null \
+                 | python3 -c "import json,sys; print(json.load(sys.stdin).get('checkup_utc',''))" 2>/dev/null) || true
+          [ -n "$last" ] || { echo "Couldn't read the last check-up time just now - checking again next run"; exit 0; }
           age=$(( ( $(date -u +%s) - $(date -u -d "$last" +%s) ) / 3600 ))
           title="Guide or check-up has stopped running"
           open=$(gh issue list --state open --author "app/github-actions" --search "\"$title\" in:title" --json number -q '.[0].number')
@@ -102,6 +104,7 @@ jobs:
           fi
 
       - name: Remember the result
+        if: ${{ always() }}
         run: |
           mkdir w && cp "$RUNNER_TEMP/watch.json" w/ && cd w
           git init -q -b watch
