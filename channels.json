@@ -1,0 +1,599 @@
+{
+ "mode": "nightly",
+ "ran_utc": "2027-01-01 22:32",
+ "missing_on": {
+  "main": 66,
+  "backup": 110
+ },
+ "newly_missing": {
+  "main": [],
+  "backup": []
+ },
+ "login": {
+  "main": "ok",
+  "backup": "ok"
+ },
+ "matched": {
+  "main": 378,
+  "backup": 334
+ },
+ "main_days_left": 14.7,
+ "backup_days_left": 129.0,
+ "checkup_utc": "2027-01-01 22:32",
+ "second_try": {
+  "at_ist": "05:45",
+  "tried": 108,
+  "recovered": 6
+ },
+ "services_not_tested": 0,
+ "best_copy": {
+  "compared": 40,
+  "switched_to_better_copy": {
+   "main": [
+    "Star Plus HD",
+    "Zee TV HD",
+    "Zee Cinema HD",
+    "Sony Max HD"
+   ],
+   "backup": [
+    "9XM",
+    "Star Bharat HD",
+    "Star Plus HD",
+    "Sony Max HD",
+    "Sony SAB HD",
+    "Zing",
+    "Sony Pix HD",
+    "Astro Cricket HD",
+    "&TV HD",
+    "&Pictures HD",
+    "Star Gold HD",
+    "HBO 2"
+   ]
+  },
+  "details": {
+   "Star Plus HD": "720p -> 1080p",
+   "9XM": "1080p, catch-up",
+   "Zee TV HD": "720p -> 1080p",
+   "Zee Cinema HD": "old copy didn't play -> 1080p",
+   "Star Bharat HD": "old copy didn't play -> 720p",
+   "Sony Max HD": "old copy didn't play -> 1080p",
+   "Sony SAB HD": "? -> 1080p",
+   "Zing": "old copy didn't play -> 576p",
+   "Sony Pix HD": "1080p, catch-up",
+   "Astro Cricket HD": "720p, catch-up",
+   "&TV HD": "1080p, catch-up",
+   "&Pictures HD": "1080p, catch-up",
+   "Star Gold HD": "1080p, catch-up",
+   "HBO 2": "1080p, catch-up"
+  }
+ },
+ "tested": {
+  "main": 378,
+  "backup": 334
+ },
+ "working": {
+  "main": 321,
+  "backup": 289
+ },
+ "drops": {
+  "main": {
+   "now": 321,
+   "before": 360,
+   "week_avg": 360
+  }
+ },
+ "week": {
+  "from": "2026-12-27",
+  "to": "2027-01-02",
+  "mornings": 7,
+  "late_starts": [],
+  "reliability": {
+   "main": {
+    "avg_pct": 93.7,
+    "worst_pct": 84.9,
+    "mornings": 7
+   },
+   "backup": {
+    "avg_pct": 88.9,
+    "worst_pct": 85.6,
+    "mornings": 7
+   }
+  },
+  "flaky": [
+   "Box Cinema (failed 5 of 7 mornings)",
+   "IQRA TV (UK) (failed 4 of 7 mornings)",
+   "Saama News (failed 4 of 7 mornings)",
+   "Ramdhenu (failed 3 of 7 mornings)",
+   "Rang (failed 3 of 7 mornings)",
+   "GEO Entertainment (failed 2 of 7 mornings)"
+  ],
+  "newly_down": [
+   "&Xplor HD",
+   "Alankar TV",
+   "Channel 24 HD",
+   "Disney Junior",
+   "IQRA TV (UK)",
+   "India News",
+   "India News Haryana",
+   "India News MP CG",
+   "India News Rajasthan",
+   "India News UP UK",
+   "Ishaara TV",
+   "Janta TV",
+   "MNX HD",
+   "Miniplex HD",
+   "News18 MP Chhattisgarh",
+   "News18 Rajasthan",
+   "News18 UP Uttarakhand",
+   "NewsX",
+   "Prag News",
+   "Rengoni TV",
+   "Saama News",
+   "Sony Pal",
+   "Star Movies HD",
+   "Star Sports 1 Telugu",
+   "Star Sports Kannada",
+   "Star Suvarna HD",
+   "TLC World HD",
+   "Tata Play Kannada Cinema",
+   "Zoom"
+  ],
+  "back_again": [
+   "Box Cinema",
+   "Ramdhenu",
+   "Rang"
+  ],
+  "down_all_week": [
+   "BTV Kannada",
+   "Bhojpuri Cinema",
+   "Dabangg",
+   "Dhamaal HD",
+   "Dish Cine Active",
+   "Filmworld",
+   "Green Entertainment",
+   "Housefull Movies",
+   "Hungama Dil Se HD",
+   "Hungama Nazrana HD",
+   "K News India",
+   "Krishna Vani HD",
+   "Mastii",
+   "Mta Muslim (UK)",
+   "News9 Live",
+   "Prajaa TV",
+   "Romedy Now HD",
+   "SuperSport Cricket HD"
+  ],
+  "switched_now": [
+   "Abbtakk News",
+   "Brit Asia TV",
+   "Capital TV",
+   "City 41",
+   "City 42",
+   "Colors Kannada HD",
+   "Dawn News",
+   "Discovery Turbo",
+   "Discovery World HD",
+   "Eurosport HD",
+   "Hungama Kadak Hits",
+   "Hungama Pop Pataka",
+   "Islam Channel Urdu (UK)",
+   "Kanshi TV SD (UK)",
+   "MTV Plus HD",
+   "Movies Now HD",
+   "Sony Ten 1 HD",
+   "Sony Wah",
+   "Star Movies Select HD",
+   "Star Sports 1 HD",
+   "Star Sports 1 Hindi HD",
+   "Star Sports Select 1 HD",
+   "TLC HD",
+   "TV5 Kannada",
+   "Takbeer (UK)",
+   "Vedic TV",
+   "Zee Bihar Jharkhand",
+   "Zee Rajasthan News"
+  ]
+ },
+ "weekly_due": false,
+ "trend": [
+  {
+   "date": "2026-12-04",
+   "main_pct": 96.05263157894737,
+   "backup_pct": 90.09009009009009,
+   "down": 20
+  },
+  {
+   "date": "2026-12-05",
+   "main_pct": 96.05263157894737,
+   "backup_pct": 90.69069069069069,
+   "down": 19
+  },
+  {
+   "date": "2026-12-06",
+   "main_pct": 95.0,
+   "backup_pct": 89.48948948948949,
+   "down": 22
+  },
+  {
+   "date": "2026-12-07",
+   "main_pct": 94.47368421052632,
+   "backup_pct": 89.1891891891892,
+   "down": 25
+  },
+  {
+   "date": "2026-12-08",
+   "main_pct": 95.26315789473684,
+   "backup_pct": 90.09009009009009,
+   "down": 20
+  },
+  {
+   "date": "2026-12-09",
+   "main_pct": 95.26315789473684,
+   "backup_pct": 89.48948948948949,
+   "down": 24
+  },
+  {
+   "date": "2026-12-10",
+   "main_pct": 95.26315789473684,
+   "backup_pct": 89.7897897897898,
+   "down": 23
+  },
+  {
+   "date": "2026-12-11",
+   "main_pct": 95.52631578947368,
+   "backup_pct": 88.88888888888889,
+   "down": 21
+  },
+  {
+   "date": "2026-12-12",
+   "main_pct": 95.5026455026455,
+   "backup_pct": 89.48948948948949,
+   "down": 21
+  },
+  {
+   "date": "2026-12-13",
+   "main_pct": 94.97354497354497,
+   "backup_pct": 88.58858858858859,
+   "down": 21
+  },
+  {
+   "date": "2026-12-14",
+   "main_pct": 94.97354497354497,
+   "backup_pct": 90.11976047904191,
+   "down": 22
+  },
+  {
+   "date": "2026-12-15",
+   "main_pct": 95.23809523809524,
+   "backup_pct": 90.11976047904191,
+   "down": 21
+  },
+  {
+   "date": "2026-12-16",
+   "main_pct": 94.97354497354497,
+   "backup_pct": 89.82035928143712,
+   "down": 19
+  },
+  {
+   "date": "2026-12-17",
+   "main_pct": 95.76719576719577,
+   "backup_pct": 89.22155688622755,
+   "down": 22
+  },
+  {
+   "date": "2026-12-18",
+   "main_pct": 95.76719576719577,
+   "backup_pct": 90.41916167664671,
+   "down": 21
+  },
+  {
+   "date": "2026-12-19",
+   "main_pct": 94.97354497354497,
+   "backup_pct": 89.22155688622755,
+   "down": 22
+  },
+  {
+   "date": "2026-12-20",
+   "main_pct": 94.97354497354497,
+   "backup_pct": 88.32335329341318,
+   "down": 24
+  },
+  {
+   "date": "2026-12-21",
+   "main_pct": 84.39153439153439,
+   "backup_pct": 89.52095808383234,
+   "down": 37
+  },
+  {
+   "date": "2026-12-22",
+   "main_pct": 95.23809523809524,
+   "backup_pct": 89.22155688622755,
+   "down": 21
+  },
+  {
+   "date": "2026-12-23",
+   "main_pct": 94.44444444444444,
+   "backup_pct": 89.22155688622755,
+   "down": 23
+  },
+  {
+   "date": "2026-12-24",
+   "main_pct": 93.91534391534391,
+   "backup_pct": 89.52095808383234,
+   "down": 23
+  },
+  {
+   "date": "2026-12-25",
+   "main_pct": 96.03174603174604,
+   "backup_pct": 90.11976047904191,
+   "down": 21
+  },
+  {
+   "date": "2026-12-26",
+   "main_pct": 94.97354497354497,
+   "backup_pct": 90.7185628742515,
+   "down": 23
+  },
+  {
+   "date": "2026-12-27",
+   "main_pct": 95.76719576719577,
+   "backup_pct": 90.11976047904191,
+   "down": 21
+  },
+  {
+   "date": "2026-12-28",
+   "main_pct": 94.70899470899471,
+   "backup_pct": 89.52095808383234,
+   "down": 23
+  },
+  {
+   "date": "2026-12-29",
+   "main_pct": 94.97354497354497,
+   "backup_pct": 90.11976047904191,
+   "down": 21
+  },
+  {
+   "date": "2026-12-30",
+   "main_pct": 94.70899470899471,
+   "backup_pct": 89.22155688622755,
+   "down": 25
+  },
+  {
+   "date": "2026-12-31",
+   "main_pct": 95.76719576719577,
+   "backup_pct": 91.31736526946108,
+   "down": 20
+  },
+  {
+   "date": "2027-01-01",
+   "main_pct": 95.23809523809524,
+   "backup_pct": 85.62874251497006,
+   "down": 21
+  },
+  {
+   "date": "2027-01-02",
+   "main_pct": 84.92063492063492,
+   "backup_pct": 86.52694610778443,
+   "down": 47
+  }
+ ],
+ "channels": 428,
+ "from_main": 349,
+ "from_backup": 79,
+ "spare_folder": 19,
+ "favourites_folder": 25,
+ "on_backup": [
+  "Abbtakk News",
+  "Brit Asia TV",
+  "Capital TV",
+  "City 41",
+  "City 42",
+  "Colors Kannada HD",
+  "Dawn News",
+  "Discovery Turbo",
+  "Discovery World HD",
+  "Eurosport HD",
+  "Hungama Kadak Hits",
+  "Hungama Pop Pataka",
+  "Islam Channel Urdu (UK)",
+  "Kanshi TV SD (UK)",
+  "MTV Plus HD",
+  "Movies Now HD",
+  "Sony Ten 1 HD",
+  "Sony Wah",
+  "Star Movies Select HD",
+  "Star Sports 1 HD",
+  "Star Sports 1 Hindi HD",
+  "Star Sports Select 1 HD",
+  "TLC HD",
+  "TV5 Kannada",
+  "Takbeer (UK)",
+  "Vedic TV",
+  "Zee Bihar Jharkhand",
+  "Zee Rajasthan News"
+ ],
+ "down_on_both": [
+  "&Xplor HD",
+  "Alankar TV",
+  "BTV Kannada",
+  "Bhojpuri Cinema",
+  "Channel 24 HD",
+  "Dabangg",
+  "Dhamaal HD",
+  "Dish Cine Active",
+  "Disney Junior",
+  "Filmworld",
+  "Green Entertainment",
+  "Housefull Movies",
+  "Hungama Dil Se HD",
+  "Hungama Nazrana HD",
+  "IQRA TV (UK)",
+  "India News",
+  "India News Haryana",
+  "India News MP CG",
+  "India News Rajasthan",
+  "India News UP UK",
+  "Ishaara TV",
+  "Janta TV",
+  "K News India",
+  "Krishna Vani HD",
+  "MNX HD",
+  "Mastii",
+  "Miniplex HD",
+  "Mta Muslim (UK)",
+  "News18 MP Chhattisgarh",
+  "News18 Rajasthan",
+  "News18 UP Uttarakhand",
+  "News9 Live",
+  "NewsX",
+  "Prag News",
+  "Prajaa TV",
+  "Rengoni TV",
+  "Romedy Now HD",
+  "Saama News",
+  "Sony Pal",
+  "Star Movies HD",
+  "Star Sports 1 Telugu",
+  "Star Sports Kannada",
+  "Star Suvarna HD",
+  "SuperSport Cricket HD",
+  "TLC World HD",
+  "Tata Play Kannada Cinema",
+  "Zoom"
+ ],
+ "not_on_either": [
+  "ATV Entertainment",
+  "Colors Cineplex Bollywood",
+  "Colors Cineplex Superhits",
+  "ET Now Swadesh",
+  "Filmazia Entertainment",
+  "Food XP",
+  "Gtv HD",
+  "Kohinoor News",
+  "Ltn Family",
+  "News One",
+  "News18 Assam North East",
+  "News18 Delhi NCR Jammu Kashmir",
+  "News18 Punjab Haryana",
+  "Rohi TV",
+  "Sindh Entertainment",
+  "Zee Biskope"
+ ],
+ "outage": false,
+ "not_working_folder": [
+  "Dabangg",
+  "Housefull Movies",
+  "Dish Cine Active",
+  "Hungama Nazrana HD",
+  "Hungama Dil Se HD",
+  "Mastii",
+  "K News India",
+  "News9 Live",
+  "Romedy Now HD",
+  "SuperSport Cricket HD",
+  "Krishna Vani HD",
+  "BTV Kannada",
+  "Prajaa TV",
+  "Bhojpuri Cinema",
+  "Dhamaal HD",
+  "Mta Muslim (UK)",
+  "Green Entertainment",
+  "Filmworld"
+ ],
+ "replacements": {},
+ "down_days": {
+  "Sony Pal": 1,
+  "Ishaara TV": 1,
+  "Miniplex HD": 1,
+  "Zoom": 1,
+  "India News": 1,
+  "Janta TV": 1,
+  "News18 UP Uttarakhand": 1,
+  "News18 MP Chhattisgarh": 1,
+  "News18 Rajasthan": 1,
+  "India News Haryana": 1,
+  "India News Rajasthan": 1,
+  "India News MP CG": 1,
+  "India News UP UK": 1,
+  "NewsX": 1,
+  "Star Movies HD": 1,
+  "MNX HD": 1,
+  "&Xplor HD": 1,
+  "Disney Junior": 1,
+  "Star Sports 1 Telugu": 1,
+  "Star Suvarna HD": 1,
+  "Tata Play Kannada Cinema": 1,
+  "Prag News": 1,
+  "Rengoni TV": 1,
+  "Alankar TV": 1,
+  "IQRA TV (UK)": 1,
+  "Mta Muslim (UK)": 60,
+  "Saama News": 2,
+  "Channel 24 HD": 1,
+  "Green Entertainment": 11,
+  "Filmworld": 36,
+  "Housefull Movies": 36,
+  "Dabangg": 60,
+  "Dish Cine Active": 36,
+  "Hungama Nazrana HD": 60,
+  "Hungama Dil Se HD": 60,
+  "Mastii": 60,
+  "Romedy Now HD": 36,
+  "TLC World HD": 1,
+  "K News India": 36,
+  "News9 Live": 36,
+  "BTV Kannada": 36,
+  "Prajaa TV": 36,
+  "Star Sports Kannada": 1,
+  "SuperSport Cricket HD": 36,
+  "Bhojpuri Cinema": 38,
+  "Dhamaal HD": 60,
+  "Krishna Vani HD": 60
+ },
+ "down_guide_ids": [
+  "Alankar",
+  "AndXplorHD",
+  "BTVKannada",
+  "Dabangg",
+  "DhamaalHD",
+  "DishCineActive",
+  "HousefullMovies",
+  "HungamaDilSeHD",
+  "HungamaNazranaHD",
+  "IsharaTV.in",
+  "KNewsIndia",
+  "KrishnaVaniHD",
+  "MTAMuslim.uk",
+  "Mastiii.in",
+  "MiniplexHD",
+  "News9Live",
+  "PrajaaTV",
+  "SonySIX.in",
+  "StarSports1Telugu",
+  "iqratv.uk",
+  "ts13",
+  "ts14",
+  "ts144",
+  "ts174",
+  "ts181",
+  "ts183",
+  "ts189",
+  "ts203",
+  "ts205",
+  "ts214",
+  "ts222",
+  "ts234",
+  "ts273",
+  "ts30",
+  "ts371",
+  "ts423",
+  "ts467",
+  "ts554",
+  "ts785",
+  "ts79",
+  "ts96"
+ ],
+ "playlist_changed": true,
+ "hold": false,
+ "uploaded": true
+}
